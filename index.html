@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aayush Mishra | Portfolio</title>
+
+  <!-- Clean modern font (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet & JavaScript -->
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#about" class="nav-brand">Aayush Mishra</a>
+
+      <div class="nav-right">
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+        </nav>
+
+        <!-- Dual Light / Dark Theme Switcher -->
+        <div class="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-value="light" aria-pressed="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <span>Light</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="dark" aria-pressed="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span>Dark</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button (styled for small screens in Step 4) -->
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+        <!-- About Me Section -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="eyebrow">B.Tech Computer Science • 1st Year</span>
+          <h1 class="about-title">Hi, I'm Aayush Mishra.</h1>
+          <p class="about-text">
+            I'm a first-year Computer Science engineering student based in Bhubaneswar,
+            building my foundation in programming, web development, and problem-solving.
+            I enjoy turning clean ideas into simple, functional projects—both in code and behind the camera.
+          </p>
+
+          <div class="about-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <div class="avatar-frame">
+            <!-- To add your photo later: place profile.jpg inside assets/images/,
+                 uncomment the <img> line below, and delete the <span> line -->
+            <!-- <img src="assets/images/profile.jpg" alt="Aayush Mishra" class="avatar-img" /> -->
+            <span class="avatar-initials">AM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-degree">B.Tech in Computer Science &amp; Engineering</h3>
+                <p class="timeline-school">Silicon University, Bhubaneswar</p>
+              </div>
+              <span class="timeline-date">2026 – Present</span>
+            </div>
+            <p class="timeline-details">
+              First-year undergraduate focusing on core engineering fundamentals, including
+              Computer Programming in C, Engineering Mathematics, Basic Electrical Engineering,
+              and Engineering Mechanics.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-degree">Higher Secondary Education (Class XII)</h3>
+                <p class="timeline-school">Your School Name, City</p>
+              </div>
+              <span class="timeline-date">2024 – 2026</span>
+            </div>
+            <p class="timeline-details">
+              Completed senior secondary education in the Science stream (Physics, Chemistry,
+              and Mathematics). Replace this text with your school name, board, or notable achievements.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+        <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 class="skill-category">Languages</h3>
+            <ul class="skill-list">
+              <li class="skill-tag">C</li>
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">HTML5</li>
+              <li class="skill-tag">CSS3</li>
+              <li class="skill-tag">JavaScript (ES6+)</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-category">Tools &amp; Platforms</h3>
+            <ul class="skill-list">
+              <li class="skill-tag">Git &amp; GitHub</li>
+              <li class="skill-tag">VS Code</li>
+              <li class="skill-tag">Git Bash / CMD</li>
+              <li class="skill-tag">Google Cloud Basics</li>
+              <li class="skill-tag">Markdown</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-category">Core &amp; Creative</h3>
+            <ul class="skill-list">
+              <li class="skill-tag">Problem Solving</li>
+              <li class="skill-tag">Responsive Layout</li>
+              <li class="skill-tag">Technical Writing</li>
+              <li class="skill-tag">Photography</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Web Development</span>
+            </div>
+            <h3 class="project-title">Personal Portfolio Website</h3>
+            <p class="project-desc">
+              A minimalist single-page portfolio built from scratch with semantic HTML,
+              modern CSS Grid/Flexbox, and a persistent Light/Dark theme switcher.
+            </p>
+            <ul class="project-tech">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <!-- Replace # with your actual GitHub repository or live site URL -->
+              <a href="#" class="project-link">GitHub &rarr;</a>
+              <a href="#" class="project-link">Live Demo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Problem Solving</span>
+            </div>
+            <h3 class="project-title">Algorithmic Practice Hub</h3>
+            <p class="project-desc">
+              A structured repository of competitive programming and logic exercises
+              covering loops, conditionals, arrays, and mathematical problem-solving.
+            </p>
+            <ul class="project-tech">
+              <li>Python</li>
+              <li>C</li>
+              <li>Git</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Engineering Lab</span>
+            </div>
+            <h3 class="project-title">Starter C Utility Project</h3>
+            <p class="project-desc">
+              A placeholder card for your next coursework or personal build—such as a
+              command-line calculator, grade tracker, or hardware prototype.
+            </p>
+            <ul class="project-tech">
+              <li>C</li>
+              <li>CLI</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link">GitHub &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <h2 class="footer-title">Let's Connect</h2>
+          <p class="footer-text">
+            Open to collaborating on beginner projects, learning new technologies, and connecting with fellow developers.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <!-- Replace these placeholder links with your real profiles and email -->
+          <a href="mailto:your.email@example.com" class="footer-link">Email</a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="year">2026</span> Aayush Mishra. Built from scratch with HTML, CSS &amp; JavaScript.
+        </p>
+        <a href="#about" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>
